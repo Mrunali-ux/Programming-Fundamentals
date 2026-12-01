@@ -38,17 +38,25 @@ int main() {
 
 
 
-    int n = 123, count = 0 ;
-    // printf("Enter a number : ");
-    // scanf("%d",&n);
+//     int n = 123, count = 0 ;
+//     // printf("Enter a number : ");
+//     // scanf("%d",&n);
 
 
-    for (count = 0 ; n > 0 ; n /= 10) {
-            count++;
+//     for (count = 0 ; n > 0 ; n /= 10) {
+//             count++;
         
-    }
+//     }
 
-    printf(" Number of digits %d\n",count);
+//     printf(" Number of digits %d\n",count);
+
+
+int num = 5 , fact = 1;
+
+for ( int i = 1 ; i<=num ; i++){
+    fact = fact * i;
+}
+printf(" Factorial %d\n", fact);
 
      return 0;
 }
