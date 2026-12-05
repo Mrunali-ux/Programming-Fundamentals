@@ -1,4 +1,5 @@
 #include <stdio.h>
+#include<stdbool.h>
 
 int main() {
     
@@ -126,6 +127,32 @@ int main() {
 
     // printf("After swapping : a = %d , b = %d\n", a ,b);
 
-    
+    // int a = 100000 , b = 100000;
+
+    // printf(" By Multiplying : %lld\n", ((long long) a*b));
+
+    // int a = 7 , b = 2;
+
+    // printf(" Division : %d\n", a/b);
+
+    // printf(" Division : %.2f\n" , ((double)a/b));
+
+    // char c = 'A';
+    // printf("Ascii : %d\n",c);
+
+    // printf("Character %c\n",c+32);
+
+    // int m = 1;
+    // float r = 1.0;
+    // double u = 1.0000000;
+    // char n = 'A';
+    // bool l = 1;
+
+    // printf("Integer size : %zu\n",sizeof(m));
+    // printf("Float Size : %zu",sizeof(r));
+    // printf("Double size : %zu\n", sizeof(double));
+    // printf("Char Size : %zu\n",sizeof(n));
+    // printf("Bool Szie : %zu\n",sizeof(l));
+
              return 0;
 }

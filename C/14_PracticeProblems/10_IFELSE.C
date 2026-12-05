@@ -324,7 +324,6 @@ int main()
     //     break;
     // }
 
-
     // int num = 456 , rest;
 
     //  if (num < 1 || num > 99) {
@@ -353,7 +352,6 @@ int main()
     // if (num >= 100 && rest !=0){
     //     printf("  ");
     // }
-
 
     // if (rest >= 1 && rest <= 9)
     // {
@@ -403,7 +401,7 @@ int main()
     //         case 19: printf("Nineteen"); break;
     //     }
     // }
-  
+
     // else {
     //       switch (rest / 10) {
     //         case 2: printf("Twenty"); break;
@@ -431,8 +429,6 @@ int main()
     //     }
     // }
     // printf("\n");
-
-
 
     // int num = 1221 , fd , ld ;
 
@@ -495,7 +491,7 @@ int main()
     //         case 6: printf("Sixty"); break;
     //         case 7: printf("Seventy"); break;
     //         case 8 : printf("Eighty"); break;
-    //         case 9: printf("Ninety"); break; 
+    //         case 9: printf("Ninety"); break;
     //     }
     //     if ( num % 10 !=0) {
     //         printf(" ");
@@ -514,7 +510,6 @@ int main()
     // }
     // printf("\n");
 
-
     // int num = 123 , fd, md, ld, r ;
     // printf("Number is : %d\n",num);
     // fd = num / 100;
@@ -525,5 +520,125 @@ int main()
 
     // printf("Reverse : %d\n",r);
 
+    // int n ;
+    // printf("Enter the integer : \n");
+    // scanf("%d",&n);
+
+    // if ( ( n > 0) && ( n % 2 == 0)) {
+    //     printf("Positive Even ");
+    // }
+    // else if ( ( n > 0 ) && ( n % 2 != 0)) {
+    //     printf("Positvie Odd");
+    // }
+    // else if ( ( n < 0 ) && ( n % 2 == 0)) {
+    //     printf("Negativr Even");
+    // }
+    // else if ( ( n < 0 ) && ( n % 2 != 0 )) {
+    //     printf("Negative Odd");
+    // }
+    // else {
+    //     printf("0");
+
+    // }
+
+    // int a1 = 30 , a2 = 60 , a3 = 90;
+
+    // if ( (a1 > 0 && a2 > 0 && a3 > 0) && (a1+a2+a3 == 180)) {
+    //     printf("Valid Traiangle checker ");
+    // }
+    // else {
+    //     printf("Not valid");
+    // }
+
+    // int selling_price = 12;
+    // float cost_price = 10.00;
+
+    // if ( selling_price > cost_price) {
+    //     printf("Profit");
+    // }
+    // else if ( cost_price > selling_price) {
+    //     printf("Loss");
+    // }
+    // else {
+    //     printf("No Profit and No Loss");
+    // }
+
+    // char ch;
+    // printf("Input Character : ");
+    // scanf("%c\n",&ch);
+
+    // if ( (ch >= 'A') && (ch <= 'Z')) {
+    //     printf("Uppercase ");
+    // }
+    // else if ((ch >= 'a') && (ch <= 'z')) {
+    //     printf("Lowercase");
+    // }
+    // else if ((ch >= '0') && (ch <= '9')) {
+    //     printf("Digit");
+    // }
+    // else {
+    //     printf("Special Character");
+    // }
+
+    // int a = 30, b = 60, c = 90;
+
+    // if ((a + b > c) && (a + c > b) && (b + c > a))
+    // {
+    //     printf("Valid Triangle");
+
+    //     if ((a == b) && (b == c))
+    //     {
+    //         printf("Equilateral Triangle");
+    //     }
+    //     else if ((a == b) || (b == c) || (a == c))
+    //     {
+    //         printf("Isosceles");
+    //     }
+    //     else
+    //     {
+    //         printf("Scalene");
+    //     }
+    // }
+    // else
+    // {
+    //     printf("Invalid");
+    // }
+
+    // float unit = 280.00;
+    // float bill = 0.0 , total_bill = 0.0;
+
+    // if ( unit <= 50 ) {
+    //     bill = unit * 0.50;
+    // }
+    // else if ( unit <= 150 ) {
+    //     bill = (50*0.50) + ((unit - 50) * 0.75);
+    // } else if ( unit <= 250) {
+    //     bill = (unit - 150 ) * 1.20;
+    // }
+    // else {
+    //     bill = (unit - 250) * 1.50;
+    // }
+
+    // total_bill = bill + (bill * 0.20);
+    // printf("Total Electricity bill : %.2f\n",total_bill);
+
+    // float income = 400000 ;
+    // float tax = 0.0 ,  total_tax = 0.0;
+
+    // if ( income <= 300000) {
+    //     tax = 0.0;
+    // }
+    // else if ( income <= 600000) {
+    //     tax = (income - 300000) * (0.05);
+    // }
+    // else if (income <= 900000){
+    //     tax = (300000*0.05) + ((income - 600000) * 0.10);
+    // }
+    // else {
+    //     tax = (300000 * 0.05) + (300000*0.10) + ((income-900000)*0.15);
+    // }
+
+    // total_tax = tax + (tax*0.04) ;
+    // printf("%f\n",total_tax);
     return 0;
 }
