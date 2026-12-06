@@ -698,7 +698,139 @@ int main()
 
     // printf("Total : %.2f\n",total_fare);
 
+    // int x = 0, y = 4;
 
-    
+    // if (x == 0 && y == 0)
+    // {
+    //     printf("Origin");
+    // }
+    // else if (x == 0)
+    // {
+    //     printf("Y - axis");
+    // }
+    // else if (y == 0)
+    // {
+    //     printf("X axis");
+    // }
+    // else if (x > 0 && y > 0)
+    // {
+    //     printf("Right and Up");
+    // }
+    // else if (x < 0 && y > 0)
+    // {
+    //     printf("Left and up");
+    // }
+    // else if (x < 0 && y < 0)
+    // {
+    //     printf("Left and Bottom");
+    // }
+    // else if (x > 0 && y < 0)
+    // {
+    //     printf("Right and Down");
+    // }
+
+    // int a = 1 , b = 2 , c = 4  , D = 0 , x ;
+    // D = (b*b) - 4 * a * c ;
+
+    // if ( D > 0 ) {
+    //     printf("Real and Distinct");
+    // }
+    // else if ( D == 0 ){
+    //     printf("Real and Equal");
+    // }
+    // else if ( D < 0 ) {
+    //     printf("Imaginary");
+    // }
+
+    // int a = 1 , b = 2 , c = 3 ;
+
+    // if ( a >= b ) {
+    //     printf("a is bigger than b ");
+    //     if ( a >= c ) {
+    //         printf("a is bigger than c");
+    //     }
+    //     else {
+    //         printf("c is bigger than a");
+    //     }
+    // }
+    // else if ( b >= a) {
+    //     printf(" b is bigger than a");
+    //     if ( b >= c) {
+    //         printf("b is bigger than c");
+    //     }
+    //     else {
+    //         printf(" c is bigger than b ");
+    //     }
+    // }
+    // else {
+    //     printf(" c is bigger than a and b");
+    // }
+
+
+//     int a = 1 , b = 2 , c = 3;
+
+//    if ((a > b && a < c) || ( a > c && a < b)){
+//     printf(" %d is 2nd largest ", a);
+//    } else if ((b > a && b < c) || ( b > c && b < a)){
+//     printf("%d is 2nd largest ", b);
+//    } else {
+//     printf("%d is 2nd largest ", c);
+//    }
+
+// int year =  2027;
+
+// if ( year % 4 == 0 ){
+//     if ( year % 100 == 0 ) {
+//         if ( year % 400 == 0){
+//             printf("leap year \n");
+//         }
+//         else {
+//             printf("Not a leap year");
+//         } 
+//     } else {
+//         printf("Leap Year ");
+//     }
+
+// } else {
+//     printf("Not a leap year");
+// }
+
+// float account_balance = 500.00 ;
+// int withdraw_amount = 200 ;
+
+// if ( withdraw_amount > 0 && withdraw_amount % 100 ==0 ) {
+//     if ( withdraw_amount + 5 <= account_balance) {
+//         account_balance = account_balance - (withdraw_amount + 5);
+//         printf("Withdrawal processsed");
+//         printf("Remaing balance %.2f\n",account_balance);
+//     }
+//     else {
+//         printf("Eerror");
+//     }
+// } else {
+//     printf("Insufficient withdrawal");
+// }
+
+// int a = 1 , b = 2;
+// int max = ( a > b ) ? a : b;
+// int min = ( a < b ) ? a : b ;
+// printf("Maximum %d",max);
+// printf("Minimum %d",min);
+
+// int a = 1 , b = 2 , c = 3 ;
+// int max = ( a > b) ? ( a > c  ? a : c ) : ( b > c ? b : c );
+
+// int min = ( a < b ) ? ( a < c ? a : c ) : ( b < c ? b : c);
+
+
+// printf("Largest %d\n",max);
+// printf("Smallest %d\n",min);
+
+// int n = 6;
+// int sign_classifier = ( n > 0 ) ? ( printf("Positive")) : ( n < 0 ? printf("Negative ") : printf("Equals to 0"));  
+
+// printf("%d\n",sign_classifier);
+
+
     return 0;
 }
