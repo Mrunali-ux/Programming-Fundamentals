@@ -624,7 +624,6 @@ int main()
 
     // float income = 400000 ;
     // float tax = 0.0 ,  total_tax = 0.0;
-
     // if ( income <= 300000) {
     //     tax = 0.0;
     // }
@@ -637,8 +636,69 @@ int main()
     // else {
     //     tax = (300000 * 0.05) + (300000*0.10) + ((income-900000)*0.15);
     // }
-
     // total_tax = tax + (tax*0.04) ;
     // printf("%f\n",total_tax);
+
+    // float litres = 4000;
+    // float bill , total_bill;
+    // if ( litres <= 1000) {
+    //     bill = 100;
+    // }
+    // else if ( litres <= 3000) {
+    //     bill = 100 + ((litres - 1000) * 0.15) ;
+    // }
+    // else if ( litres <= 5000) {
+    //     bill = 100 + (2000 * 0.15) + ((litres - 3000) * 0.25);
+    // }
+    // else {
+    //     bill = 100 + (2000 * 0.15) + (2000* 0.25) + ((litres - 5000) * 0.40);
+    // }
+    // total_bill = bill + 50 ;
+    // printf("Total Bill Consumed in a  month : %.2f\n",total_bill);
+
+    // float data_used = 4.0;
+    // float charge = 0.0 , total_charge = 0.0;
+
+    // if ( data_used <= 2.0 ) {
+    //     charge = 0 ;
+    // }
+    // else if ( data_used <= 5.0) {
+    //     charge = 0 +  ((data_used - 2.0) * 20);
+    // }
+    // else if ( data_used <= 10.0 ) {
+    //     charge = 0 + ( 3.0 * 20) + ((data_used - 5.0) * 35);
+    // }
+    // else {
+    //     charge = 0 + ( 3.0 * 20) + ( 5.0 * 35) + ((data_used - 10.0) * 50);
+    // }
+
+    // total_charge = charge + (charge * 0.18) ;
+    // printf("Total Charge = %.2f\n",total_charge);
+
+    // float  km = 15.0 ;
+    // float fare = 0.0 , total_fare = 0.0;
+
+    // if ( km <= 2) {
+    //     fare = 30;
+    // }
+    // else if ( km <= 10) {
+    //     fare = 30 + ((km - 2) * 10);
+    // }
+    // else if ( km <= 20 ) {
+    //     fare = 30 + ( 8 * 10) + ((km - 10) * 8);
+    // }
+    // else {
+    //     fare = 30 + ( 8 * 10 ) + ( 10 * 8 ) + (( km - 20) * 6);
+    // }
+
+    // total_fare = fare ;
+    // if ( total_fare > 200 ){
+    //     total_fare = total_fare - (total_fare * 0.10);
+    // }
+
+    // printf("Total : %.2f\n",total_fare);
+
+
+    
     return 0;
 }
