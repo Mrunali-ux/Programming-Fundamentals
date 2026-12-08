@@ -831,6 +831,48 @@ int main()
 
 // printf("%d\n",sign_classifier);
 
+// int a = 1 , b = 2 , option = 0   ;
+// printf("Choose one option : (1/2/3/4/5)  ");
+// scanf("%d",&option);
+
+// switch(option) {
+//     case 1:
+//     printf("Sum : %d",a+b);
+//     break;
+//     case 2:
+//     printf("Subtract : %d ",a-b);
+//     break;
+//     case 3:
+//     printf("Multiplt : %d",a*b);
+//     break;
+//     case 4:
+//     printf("Divisin : %d",a/b);
+//     break;
+//     case 5:
+//     printf("Modify :%f ",  a%b);
+//     break;
+//     default :
+//         printf("Wrong option ");
+    
+// }
+
+char col;
+int row;
+
+printf("Enter chessboard square (eg. , a1 , h8) ");
+scanf("%c%d",&col,&row);
+
+if ( col >= 'a' && col <= 'h' && row >=1 && row <= 8) {
+    int col_num = (col - 'a' + 1);
+
+    if ((col_num + row) % 2 == 0) {
+        printf("Black \n");
+    } else {
+        printf("White \n");
+    }
+} else {
+    printf("Invalid chessboard square ");
+}
 
     return 0;
 }
