@@ -856,22 +856,122 @@ int main()
     
 // }
 
-char col;
-int row;
+// char col;
+// int row;
 
-printf("Enter chessboard square (eg. , a1 , h8) ");
-scanf("%c%d",&col,&row);
+// printf("Enter chessboard square (eg. , a1 , h8) ");
+// scanf("%c%d",&col,&row);
 
-if ( col >= 'a' && col <= 'h' && row >=1 && row <= 8) {
-    int col_num = (col - 'a' + 1);
+// if ( col >= 'a' && col <= 'h' && row >=1 && row <= 8) {
+//     int col_num = (col - 'a' + 1);
 
-    if ((col_num + row) % 2 == 0) {
-        printf("Black \n");
-    } else {
-        printf("White \n");
-    }
+//     if ((col_num + row) % 2 == 0) {
+//         printf("Black \n");
+//     } else {
+//         printf("White \n");
+//     }
+// } else {
+//     printf("Invalid chessboard square ");
+// }
+
+// int mn = 0 ;
+// printf("Enter your month ( 1- 12) : ");
+// scanf("%d",&mn);
+
+// switch(mn) {
+//     case 1:
+//     case 3:
+//     case 5:
+//     case 7:
+//     case 8:
+//     case 10:
+//     case 12:
+//     printf("31 Days");
+//     break;
+    
+//     case 4:
+//     case 6:
+//     case 9:
+//     case 11:
+//     printf("30 Days");
+//     break;
+
+//     case 2:
+//     printf("29 or 29 days");
+//     break;
+
+//     default :
+//     printf("Invalid ");
+    
+    
+// }
+
+// char ch ;
+// printf("Enter an alphabet character : ");
+// scanf("%c", &ch);
+
+// if (( ch >= 'A' && ch <='Z') || (ch >= 'a' && ch <= 'z')) {
+//     if ( ch >= 'A' && ch <='Z') {
+//         ch = ch+32;
+//     }
+
+//     switch ( ch) {
+//         case 'a':
+//         case 'e':
+//         case 'i':
+//         case 'o':
+//         case 'u':
+//             printf("Vowel \n");
+//             break;
+
+//         default :
+//         printf("Consonant \n");
+//     }
+// } else {
+//     printf("Invalid ");
+// }
+
+// int col  , row , col_num ,  total ; 
+// printf("Enter the column number and row number : ");
+// scanf("%d\n%d",&col,&row);
+
+// col_num = ( col - 'a') + 1;
+
+// total = col + row ;
+
+// if ( total % 2 ==0 ) {
+//     printf("Black");
+// }
+// else {
+//     printf("White");
+// }
+
+// char ch ;
+// int position;
+// printf("Enter the character : ");
+// scanf(" %c",&ch);
+
+
+// if ( ch >= 'a' && ch <= 'z') {
+//      position = (ch - 'a') + 1;
+//       printf("Position of %c  is %d",ch ,position );
+// }
+// else {
+//     printf("Invalid lowercase");
+// }
+
+
+char ch ;
+printf("Enter the character : ");
+scanf(" %c",&ch);
+
+if ( ch >= 'a' && ch <= 'z') {
+     int con = (ch - 'a') + 1;
+     int div = con % 26;
+     char next_ch = 'a' + div;
+     printf(" Next character  : %c",next_ch);
 } else {
-    printf("Invalid chessboard square ");
+    printf("Invalid");
 }
 
     return 0;
