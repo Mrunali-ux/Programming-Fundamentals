@@ -961,18 +961,46 @@ int main()
 // }
 
 
-char ch ;
-printf("Enter the character : ");
-scanf(" %c",&ch);
+// char ch ;
+// printf("Enter the character : ");
+// scanf(" %c",&ch);
 
-if ( ch >= 'a' && ch <= 'z') {
-     int con = (ch - 'a') + 1;
-     int div = con % 26;
-     char next_ch = 'a' + div;
-     printf(" Next character  : %c",next_ch);
-} else {
-    printf("Invalid");
-}
+// if ( ch >= 'a' && ch <= 'z') {
+//      int con = (ch - 'a') + 1;
+//      int div = con % 26;
+//      char next_ch = 'a' + div;
+//      printf(" Next character  : %c",next_ch);
+// } else {
+//     printf("Invalid");
+// }
+
+
+// char ch ;
+// printf("Enter the character : ");
+// scanf(" %c",&ch);
+
+// if ( ch >= 'a' && ch <= 'z') {
+//      int con = ((ch - 'a') - 1) + 26 ;
+//      int div = con % 26;
+//      char next_ch = 'a' + div;
+//      printf(" Next character  : %c",next_ch);
+// } else {
+//     printf("Invalid");
+// }
+
+// char ch;
+// printf("Enter the character : ");
+// scanf(" %c",&ch);
+
+// if ( ch >='a' && ch <= 'z') {
+//     int con = ((ch - 'a')-1) + 26;
+//     int div = con % 26 ;
+//     char next_ch = 'a' + div;
+//     printf("Previous  character : %c",next_ch);
+// } else {
+//     printf("Invalid");
+// }
+
 
     return 0;
 }
