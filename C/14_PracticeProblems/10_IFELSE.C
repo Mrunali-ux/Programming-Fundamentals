@@ -1,4 +1,5 @@
 #include <stdio.h>
+#include <stdbool.h>
 
 int main()
 {
@@ -766,241 +767,296 @@ int main()
     //     printf(" c is bigger than a and b");
     // }
 
+    //     int a = 1 , b = 2 , c = 3;
 
-//     int a = 1 , b = 2 , c = 3;
+    //    if ((a > b && a < c) || ( a > c && a < b)){
+    //     printf(" %d is 2nd largest ", a);
+    //    } else if ((b > a && b < c) || ( b > c && b < a)){
+    //     printf("%d is 2nd largest ", b);
+    //    } else {
+    //     printf("%d is 2nd largest ", c);
+    //    }
 
-//    if ((a > b && a < c) || ( a > c && a < b)){
-//     printf(" %d is 2nd largest ", a);
-//    } else if ((b > a && b < c) || ( b > c && b < a)){
-//     printf("%d is 2nd largest ", b);
-//    } else {
-//     printf("%d is 2nd largest ", c);
-//    }
+    // int year =  2027;
 
-// int year =  2027;
+    // if ( year % 4 == 0 ){
+    //     if ( year % 100 == 0 ) {
+    //         if ( year % 400 == 0){
+    //             printf("leap year \n");
+    //         }
+    //         else {
+    //             printf("Not a leap year");
+    //         }
+    //     } else {
+    //         printf("Leap Year ");
+    //     }
 
-// if ( year % 4 == 0 ){
-//     if ( year % 100 == 0 ) {
-//         if ( year % 400 == 0){
-//             printf("leap year \n");
-//         }
-//         else {
-//             printf("Not a leap year");
-//         } 
-//     } else {
-//         printf("Leap Year ");
-//     }
+    // } else {
+    //     printf("Not a leap year");
+    // }
 
-// } else {
-//     printf("Not a leap year");
-// }
+    // float account_balance = 500.00 ;
+    // int withdraw_amount = 200 ;
 
-// float account_balance = 500.00 ;
-// int withdraw_amount = 200 ;
+    // if ( withdraw_amount > 0 && withdraw_amount % 100 ==0 ) {
+    //     if ( withdraw_amount + 5 <= account_balance) {
+    //         account_balance = account_balance - (withdraw_amount + 5);
+    //         printf("Withdrawal processsed");
+    //         printf("Remaing balance %.2f\n",account_balance);
+    //     }
+    //     else {
+    //         printf("Eerror");
+    //     }
+    // } else {
+    //     printf("Insufficient withdrawal");
+    // }
 
-// if ( withdraw_amount > 0 && withdraw_amount % 100 ==0 ) {
-//     if ( withdraw_amount + 5 <= account_balance) {
-//         account_balance = account_balance - (withdraw_amount + 5);
-//         printf("Withdrawal processsed");
-//         printf("Remaing balance %.2f\n",account_balance);
-//     }
-//     else {
-//         printf("Eerror");
-//     }
-// } else {
-//     printf("Insufficient withdrawal");
-// }
+    // int a = 1 , b = 2;
+    // int max = ( a > b ) ? a : b;
+    // int min = ( a < b ) ? a : b ;
+    // printf("Maximum %d",max);
+    // printf("Minimum %d",min);
 
-// int a = 1 , b = 2;
-// int max = ( a > b ) ? a : b;
-// int min = ( a < b ) ? a : b ;
-// printf("Maximum %d",max);
-// printf("Minimum %d",min);
+    // int a = 1 , b = 2 , c = 3 ;
+    // int max = ( a > b) ? ( a > c  ? a : c ) : ( b > c ? b : c );
 
-// int a = 1 , b = 2 , c = 3 ;
-// int max = ( a > b) ? ( a > c  ? a : c ) : ( b > c ? b : c );
+    // int min = ( a < b ) ? ( a < c ? a : c ) : ( b < c ? b : c);
 
-// int min = ( a < b ) ? ( a < c ? a : c ) : ( b < c ? b : c);
+    // printf("Largest %d\n",max);
+    // printf("Smallest %d\n",min);
 
+    // int n = 6;
+    // int sign_classifier = ( n > 0 ) ? ( printf("Positive")) : ( n < 0 ? printf("Negative ") : printf("Equals to 0"));
 
-// printf("Largest %d\n",max);
-// printf("Smallest %d\n",min);
+    // printf("%d\n",sign_classifier);
 
-// int n = 6;
-// int sign_classifier = ( n > 0 ) ? ( printf("Positive")) : ( n < 0 ? printf("Negative ") : printf("Equals to 0"));  
+    // int a = 1 , b = 2 , option = 0   ;
+    // printf("Choose one option : (1/2/3/4/5)  ");
+    // scanf("%d",&option);
 
-// printf("%d\n",sign_classifier);
+    // switch(option) {
+    //     case 1:
+    //     printf("Sum : %d",a+b);
+    //     break;
+    //     case 2:
+    //     printf("Subtract : %d ",a-b);
+    //     break;
+    //     case 3:
+    //     printf("Multiplt : %d",a*b);
+    //     break;
+    //     case 4:
+    //     printf("Divisin : %d",a/b);
+    //     break;
+    //     case 5:
+    //     printf("Modify :%f ",  a%b);
+    //     break;
+    //     default :
+    //         printf("Wrong option ");
 
-// int a = 1 , b = 2 , option = 0   ;
-// printf("Choose one option : (1/2/3/4/5)  ");
-// scanf("%d",&option);
+    // }
 
-// switch(option) {
-//     case 1:
-//     printf("Sum : %d",a+b);
-//     break;
-//     case 2:
-//     printf("Subtract : %d ",a-b);
-//     break;
-//     case 3:
-//     printf("Multiplt : %d",a*b);
-//     break;
-//     case 4:
-//     printf("Divisin : %d",a/b);
-//     break;
-//     case 5:
-//     printf("Modify :%f ",  a%b);
-//     break;
-//     default :
-//         printf("Wrong option ");
-    
-// }
+    // char col;
+    // int row;
 
-// char col;
-// int row;
+    // printf("Enter chessboard square (eg. , a1 , h8) ");
+    // scanf("%c%d",&col,&row);
 
-// printf("Enter chessboard square (eg. , a1 , h8) ");
-// scanf("%c%d",&col,&row);
+    // if ( col >= 'a' && col <= 'h' && row >=1 && row <= 8) {
+    //     int col_num = (col - 'a' + 1);
 
-// if ( col >= 'a' && col <= 'h' && row >=1 && row <= 8) {
-//     int col_num = (col - 'a' + 1);
+    //     if ((col_num + row) % 2 == 0) {
+    //         printf("Black \n");
+    //     } else {
+    //         printf("White \n");
+    //     }
+    // } else {
+    //     printf("Invalid chessboard square ");
+    // }
 
-//     if ((col_num + row) % 2 == 0) {
-//         printf("Black \n");
-//     } else {
-//         printf("White \n");
-//     }
-// } else {
-//     printf("Invalid chessboard square ");
-// }
+    // int mn = 0 ;
+    // printf("Enter your month ( 1- 12) : ");
+    // scanf("%d",&mn);
 
-// int mn = 0 ;
-// printf("Enter your month ( 1- 12) : ");
-// scanf("%d",&mn);
+    // switch(mn) {
+    //     case 1:
+    //     case 3:
+    //     case 5:
+    //     case 7:
+    //     case 8:
+    //     case 10:
+    //     case 12:
+    //     printf("31 Days");
+    //     break;
 
-// switch(mn) {
-//     case 1:
-//     case 3:
-//     case 5:
-//     case 7:
-//     case 8:
-//     case 10:
-//     case 12:
-//     printf("31 Days");
-//     break;
-    
-//     case 4:
-//     case 6:
-//     case 9:
-//     case 11:
-//     printf("30 Days");
-//     break;
+    //     case 4:
+    //     case 6:
+    //     case 9:
+    //     case 11:
+    //     printf("30 Days");
+    //     break;
 
-//     case 2:
-//     printf("29 or 29 days");
-//     break;
+    //     case 2:
+    //     printf("29 or 29 days");
+    //     break;
 
-//     default :
-//     printf("Invalid ");
-    
-    
-// }
+    //     default :
+    //     printf("Invalid ");
 
-// char ch ;
-// printf("Enter an alphabet character : ");
-// scanf("%c", &ch);
+    // }
 
-// if (( ch >= 'A' && ch <='Z') || (ch >= 'a' && ch <= 'z')) {
-//     if ( ch >= 'A' && ch <='Z') {
-//         ch = ch+32;
-//     }
+    // char ch ;
+    // printf("Enter an alphabet character : ");
+    // scanf("%c", &ch);
 
-//     switch ( ch) {
-//         case 'a':
-//         case 'e':
-//         case 'i':
-//         case 'o':
-//         case 'u':
-//             printf("Vowel \n");
-//             break;
+    // if (( ch >= 'A' && ch <='Z') || (ch >= 'a' && ch <= 'z')) {
+    //     if ( ch >= 'A' && ch <='Z') {
+    //         ch = ch+32;
+    //     }
 
-//         default :
-//         printf("Consonant \n");
-//     }
-// } else {
-//     printf("Invalid ");
-// }
+    //     switch ( ch) {
+    //         case 'a':
+    //         case 'e':
+    //         case 'i':
+    //         case 'o':
+    //         case 'u':
+    //             printf("Vowel \n");
+    //             break;
 
-// int col  , row , col_num ,  total ; 
-// printf("Enter the column number and row number : ");
-// scanf("%d\n%d",&col,&row);
+    //         default :
+    //         printf("Consonant \n");
+    //     }
+    // } else {
+    //     printf("Invalid ");
+    // }
 
-// col_num = ( col - 'a') + 1;
+    // int col  , row , col_num ,  total ;
+    // printf("Enter the column number and row number : ");
+    // scanf("%d\n%d",&col,&row);
 
-// total = col + row ;
+    // col_num = ( col - 'a') + 1;
 
-// if ( total % 2 ==0 ) {
-//     printf("Black");
-// }
-// else {
-//     printf("White");
-// }
+    // total = col + row ;
 
-// char ch ;
-// int position;
-// printf("Enter the character : ");
-// scanf(" %c",&ch);
+    // if ( total % 2 ==0 ) {
+    //     printf("Black");
+    // }
+    // else {
+    //     printf("White");
+    // }
 
+    // char ch ;
+    // int position;
+    // printf("Enter the character : ");
+    // scanf(" %c",&ch);
 
-// if ( ch >= 'a' && ch <= 'z') {
-//      position = (ch - 'a') + 1;
-//       printf("Position of %c  is %d",ch ,position );
-// }
-// else {
-//     printf("Invalid lowercase");
-// }
+    // if ( ch >= 'a' && ch <= 'z') {
+    //      position = (ch - 'a') + 1;
+    //       printf("Position of %c  is %d",ch ,position );
+    // }
+    // else {
+    //     printf("Invalid lowercase");
+    // }
 
+    // char ch ;
+    // printf("Enter the character : ");
+    // scanf(" %c",&ch);
 
-// char ch ;
-// printf("Enter the character : ");
-// scanf(" %c",&ch);
+    // if ( ch >= 'a' && ch <= 'z') {
+    //      int con = (ch - 'a') + 1;
+    //      int div = con % 26;
+    //      char next_ch = 'a' + div;
+    //      printf(" Next character  : %c",next_ch);
+    // } else {
+    //     printf("Invalid");
+    // }
 
-// if ( ch >= 'a' && ch <= 'z') {
-//      int con = (ch - 'a') + 1;
-//      int div = con % 26;
-//      char next_ch = 'a' + div;
-//      printf(" Next character  : %c",next_ch);
-// } else {
-//     printf("Invalid");
-// }
+    // char ch ;
+    // printf("Enter the character : ");
+    // scanf(" %c",&ch);
 
+    // if ( ch >= 'a' && ch <= 'z') {
+    //      int con = ((ch - 'a') - 1) + 26 ;
+    //      int div = con % 26;
+    //      char next_ch = 'a' + div;
+    //      printf(" Next character  : %c",next_ch);
+    // } else {
+    //     printf("Invalid");
+    // }
 
-// char ch ;
-// printf("Enter the character : ");
-// scanf(" %c",&ch);
+    // char ch;
+    // printf("Enter the character : ");
+    // scanf(" %c",&ch);
 
-// if ( ch >= 'a' && ch <= 'z') {
-//      int con = ((ch - 'a') - 1) + 26 ;
-//      int div = con % 26;
-//      char next_ch = 'a' + div;
-//      printf(" Next character  : %c",next_ch);
-// } else {
-//     printf("Invalid");
-// }
+    // if ( ch >='a' && ch <= 'z') {
+    //     int con = ((ch - 'a')-1) + 26;
+    //     int div = con % 26 ;
+    //     char next_ch = 'a' + div;
+    //     printf("Previous  character : %c",next_ch);
+    // } else {
+    //     printf("Invalid");
+    // }
 
-// char ch;
-// printf("Enter the character : ");
-// scanf(" %c",&ch);
+    // Capstone problem
 
-// if ( ch >='a' && ch <= 'z') {
-//     int con = ((ch - 'a')-1) + 26;
-//     int div = con % 26 ;
-//     char next_ch = 'a' + div;
-//     printf("Previous  character : %c",next_ch);
-// } else {
-//     printf("Invalid");
-// }
+    int vault_id = 482;
+    char secret_char = 'E';
+    int shift_key = 8;
+    char mode = 'E';
+    int shift = shift_key % 26;
+    char result;
+
+    const int MIN_ID = 100;
+    const int MAX_ID = 999;
+    bool is_valid_id = ((vault_id >= MIN_ID) && vault_id <= MAX_ID);
+
+    bool was_upper = (secret_char >= 'A') && (secret_char <= 'Z');
+    bool was_lower = (secret_char >= 'a') && (secret_char <= 'z');
 
 
-    return 0;
-}
+    bool is_alpha = ((was_upper) || (was_lower));
+
+    if (is_valid_id && is_alpha)
+    {
+        printf(" Access Accept : Valid Character and ID ");
+
+        if (secret_char == was_upper)
+        {
+            secret_char = secret_char + 32;
+        }
+
+        switch (mode)
+        {
+        case 'E':
+            result = ('a' + ((secret_char - 'a' + shift) % 26));
+            result = was_upper ? result - 32 : result;
+            printf("Encrypted %c\n", result);
+            break;
+        case 'D':
+            result = ('a' + ((secret_char - 'a' - (shift_key % 26) + 26) % 26));
+            result = was_upper ? result - 32 : result;
+            printf(" Decrypted %c\n", result);
+            break;
+        case 'I': {
+            int d1 = vault_id / 100;
+            int d2 = (vault_id / 10) % 10;
+            int d3 = vault_id % 10;
+            int digit_sum = d1 + d2 + d3;
+
+            double ratio = (double)vault_id / (int)secret_char;
+
+            printf("Digit sum : %d\n", digit_sum);
+            printf("Valut ID Parity %s\n", (vault_id & 1)? "Odd" : "Even");
+            printf("Security Ratio %.2f\n", ratio);
+        }
+            default : printf("Invalid Mode Selected");
+            break;
+        
+        }
+    }
+        else
+        {
+            printf("Access Denied : Invalid ID or Character  ");
+        }
+
+        return 0;
+    }
