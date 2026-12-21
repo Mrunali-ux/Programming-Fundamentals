@@ -3,7 +3,7 @@
 int main() {
     int r=6;
     int h=2;
-    float pi=3.14;
+    const pi=3.14;
 
     printf("Area of Circle : %f\n",pi*r*r);
 
