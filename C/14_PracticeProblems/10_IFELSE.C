@@ -1012,6 +1012,7 @@ int main()
     bool was_upper = (secret_char >= 'A') && (secret_char <= 'Z');
     bool was_lower = (secret_char >= 'a') && (secret_char <= 'z');
 
+    
 
     bool is_alpha = ((was_upper) || (was_lower));
 
