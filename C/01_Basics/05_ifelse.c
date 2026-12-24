@@ -493,5 +493,18 @@ int main() {
     //     default :
     //     printf("Weekday");
     // }
+
+    if (1) {
+        printf("This if is excuted \n");
+    }
+    if(2.34) {
+        printf("This if is also executed \n");
+    }
+    if ('c') {
+        printf(" This character  is aslo \n ");
+    }
+    if (0) {
+        printf("I am zero i am not executed");
+    }
      return 0;
 }
