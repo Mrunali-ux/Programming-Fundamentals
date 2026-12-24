@@ -494,17 +494,28 @@ int main() {
     //     printf("Weekday");
     // }
 
-    if (1) {
-        printf("This if is excuted \n");
+    // if (1) {
+    //     printf("This if is excuted \n");
+    // }
+    // if(2.34) {
+    //     printf("This if is also executed \n");
+    // }
+    // if ('c') {
+    //     printf(" This character  is aslo \n ");
+    // }
+    // if (0) {
+    //     printf("I am zero i am not executed");
+    // }
+
+    int a  = 1 ; int b = 1 ;
+    printf(" The value of a and b is %d\n",a&&b);
+    printf("The value of a or b is %d\n",a||b);
+    printf(" The value of not(a)  is %d\n",!a);
+    
+    if ( a && b) {
+        printf("Both are true");
     }
-    if(2.34) {
-        printf("This if is also executed \n");
-    }
-    if ('c') {
-        printf(" This character  is aslo \n ");
-    }
-    if (0) {
-        printf("I am zero i am not executed");
-    }
+
+
      return 0;
 }
