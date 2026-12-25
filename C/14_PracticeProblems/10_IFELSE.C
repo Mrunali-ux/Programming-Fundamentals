@@ -998,66 +998,98 @@ int main()
 
     // Capstone problem
 
-    int vault_id = 482;
-    char secret_char = 'E';
-    int shift_key = 8;
-    char mode = 'E';
-    int shift = shift_key % 26;
-    char result;
+    // int vault_id = 482;
+    // char secret_char = 'E';
+    // int shift_key = 8;
+    // char mode = 'E';
+    // int shift = shift_key % 26;
+    // char result;
 
-    const int MIN_ID = 100;
-    const int MAX_ID = 999;
-    bool is_valid_id = ((vault_id >= MIN_ID) && vault_id <= MAX_ID);
+    // const int MIN_ID = 100;
+    // const int MAX_ID = 999;
+    // bool is_valid_id = ((vault_id >= MIN_ID) && vault_id <= MAX_ID);
 
-    bool was_upper = (secret_char >= 'A') && (secret_char <= 'Z');
-    bool was_lower = (secret_char >= 'a') && (secret_char <= 'z');
+    // bool was_upper = (secret_char >= 'A') && (secret_char <= 'Z');
+    // bool was_lower = (secret_char >= 'a') && (secret_char <= 'z');
 
     
 
-    bool is_alpha = ((was_upper) || (was_lower));
+    // bool is_alpha = ((was_upper) || (was_lower));
 
-    if (is_valid_id && is_alpha)
-    {
-        printf(" Access Accept : Valid Character and ID ");
+    // if (is_valid_id && is_alpha)
+    // {
+    //     printf(" Access Accept : Valid Character and ID ");
 
-        if (secret_char == was_upper)
-        {
-            secret_char = secret_char + 32;
-        }
+    //     if (secret_char == was_upper)
+    //     {
+    //         secret_char = secret_char + 32;
+    //     }
 
-        switch (mode)
-        {
-        case 'E':
-            result = ('a' + ((secret_char - 'a' + shift) % 26));
-            result = was_upper ? result - 32 : result;
-            printf("Encrypted %c\n", result);
-            break;
-        case 'D':
-            result = ('a' + ((secret_char - 'a' - (shift_key % 26) + 26) % 26));
-            result = was_upper ? result - 32 : result;
-            printf(" Decrypted %c\n", result);
-            break;
-        case 'I': {
-            int d1 = vault_id / 100;
-            int d2 = (vault_id / 10) % 10;
-            int d3 = vault_id % 10;
-            int digit_sum = d1 + d2 + d3;
+    //     switch (mode)
+    //     {
+    //     case 'E':
+    //         result = ('a' + ((secret_char - 'a' + shift) % 26));
+    //         result = was_upper ? result - 32 : result;
+    //         printf("Encrypted %c\n", result);
+    //         break;
+    //     case 'D':
+    //         result = ('a' + ((secret_char - 'a' - (shift_key % 26) + 26) % 26));
+    //         result = was_upper ? result - 32 : result;
+    //         printf(" Decrypted %c\n", result);
+    //         break;
+    //     case 'I': {
+    //         int d1 = vault_id / 100;
+    //         int d2 = (vault_id / 10) % 10;
+    //         int d3 = vault_id % 10;
+    //         int digit_sum = d1 + d2 + d3;
 
-            double ratio = (double)vault_id / (int)secret_char;
+    //         double ratio = (double)vault_id / (int)secret_char;
 
-            printf("Digit sum : %d\n", digit_sum);
-            printf("Valut ID Parity %s\n", (vault_id & 1)? "Odd" : "Even");
-            printf("Security Ratio %.2f\n", ratio);
-        }
-            default : printf("Invalid Mode Selected");
-            break;
+    //         printf("Digit sum : %d\n", digit_sum);
+    //         printf("Valut ID Parity %s\n", (vault_id & 1)? "Odd" : "Even");
+    //         printf("Security Ratio %.2f\n", ratio);
+    //     }
+    //         default : printf("Invalid Mode Selected");
+    //         break;
         
-        }
-    }
-        else
-        {
-            printf("Access Denied : Invalid ID or Character  ");
-        }
+    //     }
+    // }
+    //     else
+    //     {
+    //         printf("Access Denied : Invalid ID or Character  ");
+    //     }
 
+
+    // char   grade  ;
+    // int marks = 96;
+
+    // if ( marks <= 100 && marks >= 90){
+    //   grade = 'A';
+    // }
+
+    // else if ( marks <= 90 && marks >= 80){
+    //   grade = 'B';
+    // }
+
+    // else  if ( marks <= 80 && marks >= 70){
+    //   grade = 'C';
+    // }
+
+    // else if ( marks <= 70 && marks >= 60){
+    //   grade = 'D';
+    // }
+    
+    // else if ( marks <= 60 && marks >= 50){
+    //   grade = 'E';
+    // }
+
+    // else {
+    //     printf("Fail");
+    // }
+
+
+    
+   
+    
         return 0;
     }
