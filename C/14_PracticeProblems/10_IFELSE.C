@@ -1117,7 +1117,66 @@ int main()
     //     printf("You are passed \n ");
     // }
 
-    
-    
+    // int income ;
+    // float  tax = 0 ;
+    // printf("Enter  income : \n");
+    // scanf("%f",&income);
+
+    // if ( income <= 250000) {
+    //     tax = 0;
+    // }
+    // else if ( income > 250000 && income <= 500000) {
+    //     tax = 0.05 * (income - 250000);
+
+    // }
+    // else if ( income > 500000 && income <= 1000000) {
+    //     tax = 0.05 * (500000 - 250000) + 0.20 * (income - 500000);
+    // }
+    // else {
+    //     tax = 0.05 * ( 500000 - 250000) + 0.20 * (1000000 - 500000) + 0.30 * (income - 1000000);
+    // }
+    // printf("The total tax you need to pay is %f",tax);
+
+
+    // int year ;
+    // printf("Enter year : \n");
+    // scanf("%d",&year);
+
+    // if (( year % 4 == 0 && year % 100 !=0) || year % 400 == 0 ) {
+    //     printf("This is a leap year ");
+    // }
+    // else {
+    //     printf("Not a leap year");
+    // }
+
+    // char ch = 'a';
+    // printf("The character is %c\n",ch);
+    // printf("The value of character is %d\n",ch);
+    // // 97 , 122
+
+    // if ( ch >= 97 && ch <= 122) {
+    //     printf("This chaarcter is lower case ");
+    // }
+    // else {
+    //     printf("This character is uppercase \n");
+    // }
+
+    // int a = 4 , b = 2 ,c = 6 ,d = 32 ;
+    // if ( a > b && a > c && a > d){
+    //     printf("The greates of all %d",a);
+    // } 
+    // else  if ( b > a && b > c && b > d){
+    //     printf("The greates of all %d",b);
+    // } 
+    //  else  if ( c > a && c > b && c > d){
+    //     printf("The greates of all %d",c);
+    // }
+    // else {
+    //     printf("The greates of all %d",d);
+
+    // }
+
+
+
         return 0;
     }
