@@ -248,12 +248,158 @@ int main() {
     // }
     // while ( i < 5);
 
-    int number ;
-    do {
-        printf(" Enter a positive number : ");
-        scanf("%d",&number);
+    // int number ;
+    // do {
+    //     printf(" Enter a positive number : ");
+    //     scanf("%d",&number);
 
-    } while ( number > 0);
+    // } while ( number > 0);
 
+    // int i = 0 ;
+    // while ( i <= 10 ) {
+    //     printf("%d\n",i);
+    //     i+=2;
+    // }
+
+    // int numbers = 12345;
+
+    // int revNumbers = 0;
+
+    // while ( numbers) {
+    //     revNumbers = revNumbers * 10 + numbers % 10;
+    //     numbers /= 10;
+
+    // }
+
+    // int numbers = 1200;
+    // // if ( numbers == 0 ) {
+    // //     printf("0");
+    // // }
+
+    // while ( numbers > 0 ) {
+    //     printf("%d",numbers % 10);;
+    //     numbers /= 10;
+    // }
+    
+
+    // int dice = 1;
+
+    // while ( dice <= 6) {
+    //     if ( dice < 6) {
+    //         printf("No yatzy\n");
+    //     }
+    //     else {
+    //         printf("Yatzy\n");
+    //     }
+    //     dice++;
+    // }
+
+    // int i ;
+    // for ( i = 0 ; i < 10 ; i++){
+    //     printf("%d\n",i);
+    // }
+
+    // int i ;
+    // for ( i = 0 ; i <= 10 ; i+=2){
+    //     printf("%d\n",i);
+    // }
+
+    // int sum = 0;
+    // int i;
+
+    // for ( i = 1 ; i<=5 ; i++){
+    //     sum = sum + i;
+    // }
+
+    // printf("Sum is %d",sum);
+
+    // int i ;
+    // for ( i = 5 ; i > 0 ; i--) {
+    //     printf("%d\n",i);
+    // }
+
+    // int i , j ;
+    //  for ( i = 1 ; i <=2 ; i++) {
+    //     printf("Outer : %d\n", i);
+
+    //     for ( j = 1 ; j <= 3 ; j++){
+    //         printf("inner : %d\n",j);
+    //     }
+    //  }
+
+    // int i , j ;
+
+    // for (i = 1; i <= 10 ; i++){
+    //     for ( j = 1 ; j <= 10 ; j++){
+    //         printf("%d\t", i*j);
+    //     }
+    //     printf("\n");
+    // }
+
+    // for (int i = 0 ; i <= 100 ; i+=10){
+    //     printf("%d\n",i);
+    // }
+
+    // for (int i = 1 ; i < 10 ; i+=2) {
+    //     printf("%d\n",i);
+    // }
+
+    // for (int i = 2 ; i <= 512 ; i*=2){
+    //     printf("%d\n",i);
+    // }
+
+    // int number = 2;
+    // int i ;
+
+    // for ( i = 1 ; i <= 10 ; i++){
+    //     printf("%d X %d = %d\n",number , i , number *i);
+    // }
+
+    // int i ;
+    // for ( i = 0 ; i < 10 ; i++ ){
+    //     if ( i ==4 ){
+    //         break;
+    //     }
+    //     printf("%d\n",i);
+
+    // }
+
+    // int i ;
+    // for ( i = 0 ; i < 10 ; i++ ){
+    //     if ( i ==4 ){
+    //         continue ;
+    //     }
+    //     printf("%d\n",i);
+    // }
+
+    // int i ;
+    // for ( i = 0 ; i < 6 ; i++){
+    //     if ( i ==2 ){
+    //         continue;;
+    //     }
+    //     if ( i ==4 ){
+    //         break;
+    //     }
+    //     printf("%d\n",i);
+    // }
+
+    // int i = 0 ;
+    // while ( i < 10 ){
+    //     if ( i ==4 ){
+    //         break;
+    //     }
+    //     printf("%d\n",i);
+    //     i++;
+    // }
+
+    int i = 0;
+    while ( i < 10 ){
+        if ( i ==4){
+            i++;
+            continue;
+        }
+        printf("%d\n",i);
+        i++;
+    }
      return 0;
 }
