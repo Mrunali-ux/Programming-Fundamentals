@@ -204,10 +204,56 @@ int main() {
     //     printf("%d\n",myNumbers[i]);
     // }
 
-    int i;
+    // int i;
 
-    for ( i = 0 ; i <= 100 ; i++) {
-        printf("%d\n",i);
-    }
+    // for ( i = 0 ; i <= 100 ; i++) {
+    //     printf("%d\n",i);
+    // }
+
+    // int i = 0 ;
+
+    // while ( i < 5) {
+    //     printf("%d\n",i);
+    //     i++;
+    // }
+
+    // int countdown = 3;
+
+    // while ( countdown > 0) {
+    //     printf("%d\n",countdown);
+    //     countdown --;
+    // }
+    // printf("G0 \n");
+
+    // int i = 10;
+
+    // while ( i < 5) {
+    //     printf(" This will never be printed \n");
+    //     i++;
+    // }
+
+    // int i = 0;
+
+    // do {
+    //    printf("%d\n",i);
+    //    i++;
+    // } 
+    // while ( i < 5);
+
+
+    // int i = 10;
+    // do {
+    //     printf("i is %d\n",i);
+    //     i++;
+    // }
+    // while ( i < 5);
+
+    int number ;
+    do {
+        printf(" Enter a positive number : ");
+        scanf("%d",&number);
+
+    } while ( number > 0);
+
      return 0;
 }
