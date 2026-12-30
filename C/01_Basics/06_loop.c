@@ -449,7 +449,67 @@ int main() {
 
     // do while loop
 
-    
+    // int i = 0;
+    // do {
+    //     printf("The value of i is %d\n",i);
+    //     i++;
+    // } while ( i < 4);
+//    int n ;
+//    int i = 1;
+//    scanf("%d",&n);
+//     do {
+//         printf("%d\n",i);
+//         i++;
+//     }while ( i <= n);
+
+
+    // int n = 6;
+    // for ( int i = 0 ; i < n ; i++){
+    //     printf(" The value of i is %d\n",i);
+    //     }
+//    int n = 12;
+//     for ( int i = 1 ; i <= n ; i++){
+//         printf(" %d\n",i);
+//     }
+
+//  decrementing for loop
+
+// for ( int i = 5 ; i ; i--){ // i ki value non zero hai condition true 
+//     // i ki value positive number hai condition true 
+//     //  i ki value 0 hai conditon is false loop exit 
+//     // any nono zero value in c language is true 
+//     printf("%d\n",i);
+// }
+
+// int n = 12;
+// for ( int i = 12 ; i ; i--){
+//     printf("%d\n",i);
+// }
+
+//  break statement 
+
+// for ( int i = 0 ; i < 15 ; i++)
+// {
+//     if ( i == 5) {
+//         // break; // exit the loop now !
+//         continue; // skip this iteration now iteration ko terminate krta hai 
+//     }
+//     printf(" i is %d\n",i);
+// }
+
+// printf("For loop is done ");
+
+// int skip = 5 ;
+// int i = 0;
+
+// while ( i < 10 ) {
+//     if ( i == skip){
+//         i++;
+//         continue;
+//     }
+//     printf("%d\n",i);
+//     i++;
+// }
 
 
      return 0;
