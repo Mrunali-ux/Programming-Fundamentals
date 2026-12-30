@@ -392,14 +392,65 @@ int main() {
     //     i++;
     // }
 
-    int i = 0;
-    while ( i < 10 ){
-        if ( i ==4){
-            i++;
-            continue;
-        }
-        printf("%d\n",i);
-        i++;
-    }
+    // int i = 0;
+    // while ( i < 10 ){
+    //     if ( i ==4){
+    //         i++;
+    //         continue;
+    //     }
+    //     printf("%d\n",i);
+    //     i++;
+    // }
+
+    // int i = 0;
+    // while ( i < 4) {
+    //     printf("Happy B");
+    //     i = i+1;
+    // }
+
+    // int i = 0;
+    // while ( i < 10){
+    //     printf("The value of i is %d\n ",i);
+    //     i++;
+    // }
+
+    // int i = 0;
+    // while (i < 20){
+    //     printf(" %d\n",i);
+    //     i++;
+    // }
+
+    // int i = 0;
+    // while ( i <= 20){
+    //     if ( i >= 10){
+    //         printf("The value of i is %d\n",i);
+    //     }
+    //     i++;
+    // }
+
+
+    // //  increment and decremnt operator ;
+    // int i = 5;
+    // // i = i + 5;
+    // printf("tHe value of i is %d\n",i);
+
+    // i = i + 5; // 10
+    // printf("The value of i is %d\n",i);
+    // i++;//11
+    // printf("THe value of i  is %d\n",i);
+
+    // // printf("The value of i is %d\n",i++);
+
+    // printf("The valueof is %d\n",++i);
+
+    // i += 2;
+    // // same as i = i + 2;
+
+
+    // do while loop
+
+    
+
+
      return 0;
 }
